@@ -1,5 +1,6 @@
 import { useState } from "react"
 import STAR from "../images/icon-star.svg"
+import THANK_YOU from "../images/illustration-thank-you.svg"
 import "./rating.css"
 const Rating = () => {
     const [rating, setRating] = useState<number>(0)
@@ -25,7 +26,16 @@ const Rating = () => {
                 <button disabled={rating<1 || rating>5} className="submit-button" onClick={()=>setSubmitted(true)}>SUBMIT</button>
             </div>
         </>}
-        {submitted && <h1>Successfully submitted</h1>}
+        {submitted && <>
+            <div className="submitted-image-container">
+                <img src={THANK_YOU} alt="Thank you!" />
+            </div>
+            <div className="submitted-rating-badge">
+                {'You selected '+rating+' out of 5'}
+            </div>
+            <h2 className="submitted-title">Thank you!</h2>
+            <p className="submitted-para">We appreciate you taking the time to give a rating. If you ever need more support, don't hesitate to get in touch!</p>
+        </>}
     </div>
 }
 
