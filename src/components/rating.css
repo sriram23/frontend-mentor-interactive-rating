@@ -1,12 +1,12 @@
 @import "../index.css";
 
 .rating-container {
-    /* background: var(--grey-gradient); */
     background: var(--grey-950);
     padding: 2rem;
     max-width: 22rem;
     width: 100%;
     border-radius: 2rem;
+    margin: 1rem;
 }
 .icon-container {
     width: 1rem;
@@ -21,6 +21,7 @@
 .rating-text {
     color: var(--grey-500);
     line-height: 2rem;
+    margin-bottom: 2rem;
 }
 
 .button-container {
@@ -95,4 +96,22 @@
 .submitted-para {
     text-align: center;
     font-size: .97rem;
+    color: var(--grey-500);
+}
+
+@media screen and (max-width: 375px) {
+    .rating-text {
+        font-size: .8rem;
+        line-height: 1.5rem;
+    }
+    .submitted-para {
+        font-size: .75rem;
+        line-height: 1.5rem;
+    }
+    .button-container {
+        padding-right: unset;
+    }
+    .submit-container {
+        margin-right: unset;
+    }
 }
