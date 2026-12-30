@@ -8,10 +8,14 @@
   --grey-500: hsl(217, 12%, 63%);
   --grey-900: hsl(213, 19%, 18%);
   --grey-950: hsl(216, 12%, 8%);
+  --base-font: 15px;
+  --grey-gradient: linear-gradient(135deg, hsla(213, 22%, 16%, 1) 0%, hsl(216, 12%, 8%) 100%);
 
 }
 
 body {
-  background: var(--grey-950);
+  background: black;
   font-family: "Overpass", sans-serif;
+  color: var(--white);
+  font-size: var(--base-font);
 }

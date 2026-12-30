@@ -1,11 +1,12 @@
 import './App.css'
+import Rating from './components/Rating'
 
 function App() {
 
   return (
-    <>
-      <h1>Hello World!</h1>
-    </>
+    <main className='main-container'>
+      <Rating/>
+    </main>
   )
 }
 
